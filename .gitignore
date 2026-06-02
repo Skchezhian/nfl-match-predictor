@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pkl
+data/raw/
+data/processed/
+outputs/
+lambda_package.zip
+lambda_tmp/
+.env
+*.egg-info/
